@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Store E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>Local Supermarket 🛒</h1>
+            <p>All your daily essentials in one place!</p>
+        </div>
+    </header>
+
+    <main class="main-container">
+        
+        <section class="products-section">
+            <h2>Our Products</h2>
+            
+            <div class="filter-container">
+                <label for="sort-price">Sort by Price: </label>
+                <select id="sort-price" onchange="sortProducts()">
+                    <option value="default">Default</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+            </div>
+
+            <div class="products-grid" id="products-container">
+            </div>
+        </section>
+
+        <aside class="cart-section">
+            <h2>Shopping Cart</h2>
+            <div id="cart-items-container">
+                <p class="empty-message">Your cart is empty.</p>
+            </div>
+            <div class="cart-summary">
+                <h3>Total Price: ₹<span id="total-price">0</span></h3>
+                <button class="checkout-btn" onclick="alert('Order placed successfully!')">Checkout</button>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Customer Support: WhatsApp Chat Button -->
+    <a href="https://wa.me/917305715005?text=Hi,%20I%20need%20help%20with%20my%20order" class="whatsapp-btn" target="_blank">
+        Support 💬
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
